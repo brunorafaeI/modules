@@ -136,3 +136,13 @@ code {
     @apply bg-background text-foreground;
   }
 }
+
+@utility calendar-content-in {
+  @apply absolute inset-0 scale-0 opacity-0;
+  /* @apply absolute inset-0 translate-x-full opacity-0; */
+}
+
+@utility calendar-content-out {
+  @apply scale-100 opacity-100;
+  /* @apply translate-x-0 opacity-100; */
+}

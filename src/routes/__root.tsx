@@ -6,11 +6,12 @@ import {
 } from '@tanstack/react-router'
 import { TanStackRouterDevtools } from '@tanstack/react-router-devtools'
 
-import TanStackQueryLayout from '../integrations/tanstack-query/layout.tsx'
+import TanStackQueryLayout from '../integrations/tanstack-query/layout'
 
 import appCss from '../styles.css?url'
 
 import type { QueryClient } from '@tanstack/react-query'
+import { NotFound } from '@/components/page/not-found'
 
 interface MyRouterContext {
   queryClient: QueryClient
@@ -37,7 +38,7 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
       },
     ],
   }),
-
+  notFoundComponent: NotFound,
   component: () => (
     <RootDocument>
       <Outlet />
